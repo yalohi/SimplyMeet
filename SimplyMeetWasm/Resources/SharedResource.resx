@@ -139,10 +139,10 @@
         <value>Active</value>
     </data>
     <data name="ActiveAccounts" xml:space="preserve">
-        <value>Active Accounts</value>
+        <value>Active Accounts on This Server</value>
     </data>
     <data name="ActiveMatches" xml:space="preserve">
-        <value>Active Matches</value>
+        <value>Active Matches on This Server</value>
     </data>
     <data name="AdjustFilter" xml:space="preserve">
         <value>Adjust Match Filter</value>
